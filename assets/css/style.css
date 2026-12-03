@@ -119,7 +119,7 @@ body.menu-open{overflow:hidden}
 .arch{position:relative;width:min(100%,440px);margin-left:auto;aspect-ratio:4/5}
 /* Look A: thick Mountain Blue arch border, pale blue block offset behind the lower left */
 .arch-frame{display:none}
-.arch-block{position:absolute;left:-30%;bottom:-9%;width:94%;height:40%;background:rgba(10,77,148,.17);z-index:2;pointer-events:none;opacity:0;transform:translate(-24px,24px);transition:opacity 1s .7s,transform 1.4s .7s var(--ease)}
+.arch-block{position:absolute;left:-8%;bottom:-9%;width:72%;height:40%;background:rgba(10,77,148,.17);z-index:0;pointer-events:none;opacity:0;transform:translate(-24px,24px);transition:opacity 1s .7s,transform 1.4s .7s var(--ease)}
 .is-loaded .arch-block{opacity:1;transform:none}
 .arch-photo{position:absolute;inset:0;z-index:1;border:16px solid var(--mountain);border-radius:240px 240px 44px 44px;overflow:hidden;background:var(--mountain);clip-path:inset(100% 0 0 0 round 240px 240px 44px 44px);transition:clip-path 1.4s .15s var(--ease);box-shadow:var(--shadow-lg)}
 .is-loaded .arch-photo{clip-path:inset(0 0 0 0 round 240px 240px 44px 44px)}
